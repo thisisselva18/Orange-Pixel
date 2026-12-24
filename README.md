@@ -185,3 +185,8 @@ python3 -c "import uuid; print(uuid.uuid4())"
 ## Credits
 
 Designed by Selvaganesh Arunmozhi.
+
+## License
+
+Released under the [MIT License](LICENSE). You can use, change and share it, as
+long as you keep the copyright and license notice.
