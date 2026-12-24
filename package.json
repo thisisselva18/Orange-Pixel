@@ -6,7 +6,7 @@
   "private": true,
   "dependencies": {},
   "pebble": {
-    "displayName": "OrangeGrey",
+    "displayName": "Orange Pixel",
     "uuid": "92d8631c-278b-46a5-8c6c-148c93f8f350",
     "sdkVersion": "3",
     "enableMultiJS": true,

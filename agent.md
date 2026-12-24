@@ -1,11 +1,11 @@
-# agent.md — OrangeGrey watchface
+# agent.md — Orange Pixel watchface
 
 Instructions for any agent working on this project. Read this whole file before
 changing code.
 
 ## Goal
 
-Build the **OrangeGrey** Pebble watchface (C, Pebble SDK 4.x) so that it matches
+Build the **Orange Pixel** Pebble watchface (C, Pebble SDK 4.x) so that it matches
 the reference design pixel for pixel in style:
 
 `src/c/Watchface 1.0 - Selvaganesh Arunmozhi.png`

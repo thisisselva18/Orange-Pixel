@@ -21,8 +21,6 @@ Left to right: Pebble Time, Pebble Time 2, Pebble Round 2, Pebble 2 Duo.
 - Shows white on black on watches without a colour screen.
 - Redraws once a minute.
 
-On the watch and in the Pebble app it is listed as **OrangeGrey**.
-
 ## Supported watches
 
 | Watch                          | Platform  | Screen          | Colour |

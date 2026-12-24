@@ -1,6 +1,6 @@
 #include <pebble.h>
 
-// OrangeGrey: a blocky pixel watchface. See agent.md for the full design spec.
+// Orange Pixel: a blocky pixel watchface. See agent.md for the full design spec.
 
 // ---- Palette ---------------------------------------------------------------
 
