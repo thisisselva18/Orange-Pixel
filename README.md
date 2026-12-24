@@ -184,7 +184,7 @@ python3 -c "import uuid; print(uuid.uuid4())"
 
 ## Credits
 
-Designed by Selvaganesh Arunmozhi.
+Designed by [Selvaganesh Arunmozhi](https://x.com/ThisIsSelva_18).
 
 ## License
 
