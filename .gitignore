@@ -1,0 +1,17 @@
+# Build output
+build/
+.lock-waf*
+*.pbw
+
+# Dependencies
+node_modules/
+
+# Screenshots taken while testing
+/pebble_screenshot_*.png
+/shot*.png
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
